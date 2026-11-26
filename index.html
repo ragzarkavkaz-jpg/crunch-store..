@@ -1,0 +1,133 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ff6b1a">
+  <meta name="description" content="CRUNCH! — яркие сухие завтраки Choco Boom, Fruity Mix и Honey Crunch. Выбери свой вкус. Утро начинается с хруста!">
+  <meta property="og:title" content="CRUNCH! — Утро начинается с хруста">
+  <meta property="og:description" content="Три ярких вкуса сухих завтраков для твоего утра.">
+  <meta property="og:type" content="website">
+  <title>CRUNCH! — Утро начинается с хруста</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <!-- Яндекс.Метрика: вставьте реальный номер счётчика вместо YOUR_METRIKA_ID в app.js -->
+</head>
+<body>
+  <div class="announcement">БОЛЬШЕ ВКУСА. БОЛЬШЕ ХРУСТА. <span>ЗНАКОМЬСЯ С CRUNCH!</span></div>
+  <header class="header">
+    <a class="logo" href="#top" aria-label="CRUNCH — на главную">CRUNCH<span>!</span></a>
+    <nav class="nav" id="nav">
+      <a href="#catalog">Вкусы</a><a href="#why">Почему CRUNCH?</a><a href="#reviews">Отзывы</a><a href="#faq">FAQ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="cart-trigger" id="openCart" aria-label="Открыть корзину">Корзина <b id="cartCount">0</b></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Открыть меню">☰</button>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="spark">✳</span> ЗАВТРАК С ХАРАКТЕРОМ</div>
+        <h1>УТРО<br>НАЧИНАЕТСЯ<br><em>С ХРУСТА!</em></h1>
+        <p>Добавь ярких красок в своё утро. Три вкуса, один правильный настрой — выбирай свой CRUNCH!</p>
+        <div class="hero-buttons"><a class="btn btn-dark" href="#catalog" data-event="hero_catalog_click">Выбрать хлопья <span>↗</span></a><a class="text-link" href="#why">Знакомство с брендом ↓</a></div>
+        <div class="hero-note"><span class="note-star">✳</span><span>ТВОЁ УТРО.<br>ТВОИ ПРАВИЛА.</span></div>
+      </div>
+      <div class="hero-art" aria-label="Три упаковки хлопьев CRUNCH">
+        <div class="sunburst"></div>
+        <div class="floating f1">CRUNCH<br>YOUR DAY!</div><div class="floating f2">100%<br>GOOD MOOD</div>
+        <div class="pack pack-choco hero-pack"><div class="pack-top">CRUNCH!</div><div class="pack-name">CHOCO<br>BOOM</div><div class="pack-bowl">● ● ●</div><small>CHOCOLATE FLAKES</small><span class="pack-weight">300 г</span></div>
+        <div class="pack pack-fruity hero-pack"><div class="pack-top">CRUNCH!</div><div class="pack-name">FRUITY<br>MIX</div><div class="fruit-dots">● ● ● ●</div><small>FRUIT FLAKES</small><span class="pack-weight">300 г</span></div>
+        <div class="pack pack-honey hero-pack"><div class="pack-top">CRUNCH!</div><div class="pack-name">HONEY<br>CRUNCH</div><div class="honey-drip">〰</div><small>HONEY FLAKES</small><span class="pack-weight">300 г</span></div>
+        <div class="hero-sticker">NEW<br>MOOD!</div>
+      </div>
+      <div class="hero-bottom"><span>01 / 03 — НАЙДИ СВОЙ ВКУС</span><span>ВКУСНО. ЯРКО. ПРОСТО.</span></div>
+    </section>
+
+    <section class="ticker" aria-label="Слоган"><div>CRUNCH YOUR MORNING ✳ ВКУСНО НАЧИНАЕТСЯ ЗДЕСЬ ✳ CRUNCH YOUR MORNING ✳ ВКУСНО НАЧИНАЕТСЯ ЗДЕСЬ ✳</div></section>
+
+    <section class="intro section" id="why">
+      <div class="section-kicker">01 / О БРЕНДЕ</div>
+      <div class="intro-grid"><h2>НЕ ПРОСТО<br>ЗАВТРАК.<br><em>ЭТО CRUNCH!</em></h2>
+        <div class="intro-text"><p>Мы верим, что утро не обязано быть скучным. CRUNCH! — это яркие сухие завтраки для тех, кто живёт в своём ритме, любит вкус и выбирает настроение на весь день.</p><p>Открой пачку, налей молоко и добавь немного хруста в свои планы.</p><a class="under-link" href="#catalog">Выбрать свой вкус <span>↗</span></a></div>
+      </div>
+    </section>
+
+    <section class="catalog section" id="catalog">
+      <div class="catalog-head"><div><div class="section-kicker">02 / НАША КОЛЛЕКЦИЯ</div><h2>ТРИ ВКУСА.<br><em>ТВОЙ ВЫБОР.</em></h2></div><p>Какое сегодня настроение?<br>Для каждого есть свой CRUNCH.</p></div>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="why-band">
+      <div class="section-kicker">03 / ПОЧЕМУ CRUNCH?</div><h2>МАЛЕНЬКИЙ ХРУСТ.<br><em>БОЛЬШОЕ НАСТРОЕНИЕ.</em></h2>
+      <div class="benefits">
+        <article><span>✳ 01</span><h3>ТРИ ЯРКИХ ВКУСА</h3><p>Шоколад, фрукты или мёд — выбирай под своё настроение.</p></article>
+        <article><span>✳ 02</span><h3>ПРОСТО И УДОБНО</h3><p>Быстрый вариант завтрака, когда день уже зовёт вперёд.</p></article>
+        <article><span>✳ 03</span><h3>ТВОЙ РИТМ</h3><p>Добавь молоко, йогурт или любимые топпинги — миксуй по-своему.</p></article>
+      </div>
+    </section>
+
+    <section class="reviews section" id="reviews">
+      <div class="section-kicker">04 / СЛОВО ПОКУПАТЕЛЯМ</div><div class="reviews-head"><h2>ХРУСТ,<br><em>КОТОРЫЙ ЦЕПЛЯЕТ.</em></h2><span class="review-disclaimer">Демонстрационные отзывы<br>для концепции бренда</span></div>
+      <div class="review-grid">
+        <article class="review-card"><div class="stars">★★★★★</div><p>«Choco Boom — мой фаворит. Шоколадный вкус и настроение на весь день».</p><b>МИША, 19</b><small>CHOCO BOOM</small></article>
+        <article class="review-card review-yellow"><div class="stars">★★★★★</div><p>«Fruity Mix выглядит суперярко, а ещё классно заходит с йогуртом».</p><b>АНЯ, 21</b><small>FRUITY MIX</small></article>
+        <article class="review-card"><div class="stars">★★★★★</div><p>«Люблю медовый вкус. Honey Crunch — то, что нужно для спокойного утра».</p><b>ДАНЯ, 25</b><small>HONEY CRUNCH</small></article>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="cta-sticker">LET'S<br>CRUNCH!</div><div class="section-kicker">05 / ТВОЁ УТРО ЖДЁТ</div><h2>ГОТОВ К<br><em>ХРУСТЯЩЕМУ</em><br>СТАРТУ?</h2><a class="btn btn-light" href="#catalog" data-event="final_catalog_click">Выбрать свой CRUNCH! <span>↗</span></a>
+    </section>
+
+    <section class="faq section" id="faq">
+      <div class="section-kicker">06 / ЧАСТЫЕ ВОПРОСЫ</div><h2>ЕСТЬ ВОПРОСЫ?</h2>
+      <details><summary>Сколько весит одна упаковка? <span>＋</span></summary><p>Каждая упаковка в ассортименте CRUNCH! — 300 г.</p></details>
+      <details><summary>Сколько стоит одна упаковка? <span>＋</span></summary><p>В концепции интернет-магазина цена каждого вкуса составляет 299 ₽.</p></details>
+      <details><summary>Можно ли оформить настоящий заказ? <span>＋</span></summary><p>Сейчас сайт является учебным демонстрационным проектом. Форма показывает подтверждение тестовой заявки, но не отправляет заказ продавцу и не принимает оплату.</p></details>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-top"><a class="logo logo-footer" href="#top">CRUNCH<span>!</span></a><p>УТРО НАЧИНАЕТСЯ<br>С ХРУСТА.</p><div class="socials"><a href="https://vk.com/" target="_blank" rel="noopener" aria-label="VK">VK ↗</a><a href="https://t.me/" target="_blank" rel="noopener" aria-label="Telegram">TG ↗</a></div></div>
+    <div class="footer-bottom"><span>© 2026 CRUNCH! — учебный проект</span><button id="openPrivacy" class="footer-link">Политика конфиденциальности</button><a href="#top">НАВЕРХ ↑</a></div>
+    <p class="demo-note">Вымышленный бренд. Сайт создан в учебных целях. Заказы и отзывы демонстрационные.</p>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-panel" id="cartPanel" aria-label="Корзина" aria-hidden="true">
+    <div class="panel-head"><h2>ТВОЯ КОРЗИНА</h2><button class="close-panel" id="closeCart" aria-label="Закрыть">×</button></div>
+    <div id="cartItems" class="cart-items"></div><div class="cart-total"><span>ИТОГО</span><b id="cartTotal">0 ₽</b></div>
+    <button class="btn btn-dark checkout-btn" id="checkoutBtn">Оформить заявку ↗</button><button class="clear-cart" id="clearCart">Очистить корзину</button>
+    <p class="cart-hint">Демонстрационный заказ: оплата и доставка не осуществляются.</p>
+  </aside>
+
+  <div class="modal" id="orderModal" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+    <button class="modal-close" data-close-modal aria-label="Закрыть">×</button>
+    <div class="section-kicker">ПОСЛЕДНИЙ ШАГ</div><h2 id="orderTitle">ОСТАВЬ<br><em>ЗАЯВКУ!</em></h2>
+    <p class="form-intro">Заполни форму, чтобы увидеть, как работает оформление заказа. Это учебная демонстрация — данные никуда не отправляются.</p>
+    <form id="orderForm">
+      <label>Имя<input name="name" autocomplete="name" required minlength="2" placeholder="Как к тебе обращаться?"></label>
+      <label>Телефон<input name="phone" type="tel" autocomplete="tel" required placeholder="+7 900 000-00-00" pattern="[+0-9()\\-\\s]{10,20}"></label>
+      <label>Адрес доставки<input name="address" autocomplete="street-address" required minlength="5" placeholder="Город, улица, дом"></label>
+      <label class="consent"><input type="checkbox" required> <span>Я ознакомился(ась) с <button type="button" class="inline-link" id="formPrivacy">политикой конфиденциальности</button> и согласен(на) на обработку данных для демонстрации формы.</span></label>
+      <button class="btn btn-dark submit-btn" type="submit">Отправить тестовую заявку ↗</button>
+    </form>
+    <div class="success-message" id="successMessage" hidden><div class="success-icon">✓</div><h3>ЗАЯВКА СОЗДАНА!</h3><p>Это тестовое подтверждение. Реальный заказ не отправлен, оплата не производилась.</p><button class="btn btn-dark" id="finishOrder">Понятно</button></div>
+  </div>
+
+  <div class="modal privacy-modal" id="privacyModal" role="dialog" aria-modal="true" aria-labelledby="privacyTitle">
+    <button class="modal-close" data-close-modal aria-label="Закрыть">×</button><div class="section-kicker">ИНФОРМАЦИЯ</div><h2 id="privacyTitle">ПОЛИТИКА<br><em>КОНФИДЕНЦИАЛЬНОСТИ</em></h2>
+    <p><b>Статус документа.</b> Этот сайт — учебный демонстрационный проект вымышленного бренда CRUNCH!, а не действующий интернет-магазин.</p>
+    <p><b>Форма.</b> Введённые в демонстрационную форму имя, телефон и адрес используются только для проверки интерфейса в текущем сеансе. Код сайта не отправляет их на сервер, в CRM или по электронной почте и не сохраняет их в LocalStorage.</p>
+    <p><b>Корзина и аналитика.</b> Состав корзины и технические настройки UTM могут сохраняться в LocalStorage браузера. Яндекс.Метрика не активируется, пока владелец проекта не добавит собственный номер счётчика.</p>
+    <p><b>Важно.</b> Не вводите настоящие персональные данные. Перед использованием сайта для реальной торговли необходимо подготовить юридически проверенную политику, определить оператора персональных данных, подключить защищённую обработку заявок и настроить согласия в соответствии с применимым законодательством.</p>
+  </div>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">↑</button>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+Канал,utm_source,utm_medium,utm_campaign,utm_content,Пример параметров,Статус проверки
+VK, vk,social,crunch_launch,post_catalog,?utm_source=vk&utm_medium=social&utm_campaign=crunch_launch&utm_content=post_catalog,Проверить после публикации
+TikTok,tiktok,social,crunch_launch,video_flavours,?utm_source=tiktok&utm_medium=social&utm_campaign=crunch_launch&utm_content=video_flavours,Проверить после публикации
+VK Реклама,vk,cpc,crunch_launch,creative_01,?utm_source=vk&utm_medium=cpc&utm_campaign=crunch_launch&utm_content=creative_01,Проверить после публикации
+Яндекс Директ,yandex,cpc,crunch_search,ad_01,?utm_source=yandex&utm_medium=cpc&utm_campaign=crunch_search&utm_content=ad_01&utm_term= сухие_завтраки,Проверить после публикации
